@@ -1,0 +1,537 @@
+.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel KSD</title>
+    <script src="js\font-awesome-script.js"></script>
+    <link href="Style\all-style.css" rel="stylesheet">
+    <link rel="stylesheet" href="Style\font-awesome-min.css">
+    <link rel="stylesheet" href="Style\style.css">
+   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<script type="text/javascript">
+   (function(){
+      // Replace this with your REAL Public Key from EmailJS Account > Public Key
+      emailjs.init("E1moN4WxiTF5_gh_q"); 
+   })();
+</script>
+</head>
+<body class="bg-slate-50 text-slate-700 antialiased">
+
+    <nav id="navbar" class="bg-white shadow-md top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#" class="flex-shrink-0 flex items-center gap-2">
+                    <img src="logo1.jpg" alt="Hotel KSD Logo" class="logo-img">
+                    <h1 class="text-2xl font-bold text-emerald-600">HOTEL <span class="text-sky-500">KSD</span></h1>
+                </a>
+
+                <div class="hidden md:flex space-x-6 items-center">
+                    <a href="#home" class="text-slate-600 hover:text-emerald-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">accueil</a>
+                    <a href="#apartments" class="text-slate-600 hover:text-emerald-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Chambres</a>
+                    <a href="#booking" class="text-slate-600 hover:text-emerald-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Reservation</a>
+                    <a href="#reviews" class="text-slate-600 hover:text-emerald-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Avis et notes</a>
+                    <a href="#contact" class="text-slate-600 hover:text-emerald-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">A Propos</a>
+                    <a href="#booking" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-medium shadow-sm hover:shadow-md transition-all">Reserver Maintenant</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-slate-500 hover:text-emerald-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-emerald-500 transition-all">
+                        <span class="sr-only">Open main menu</span>
+                        <svg id="hamburger-icon" class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                        <svg id="close-icon" class="h-6 w-6 hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden hidden transition-all ease-out duration-300 origin-top">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="text-slate-600 hover:bg-slate-100 hover:text-emerald-600 block px-3 py-2 rounded-md text-base font-medium transition-colors">Accueil</a>
+                <a href="#apartments" class="text-slate-600 hover:bg-slate-100 hover:text-emerald-600 block px-3 py-2 rounded-md text-base font-medium transition-colors">Chambres</a>
+                <a href="#booking" class="text-slate-600 hover:bg-slate-100 hover:text-emerald-600 block px-3 py-2 rounded-md text-base font-medium transition-colors">Reservation</a>
+                <a href="#reviews" class="text-slate-600 hover:bg-slate-100 hover:text-emerald-600 block px-3 py-2 rounded-md text-base font-medium transition-colors">Avis et notes</a>
+                <a href="#contact" class="text-slate-600 hover:bg-slate-100 hover:text-emerald-600 block px-3 py-2 rounded-md text-base font-medium transition-colors">A Propos</a>
+                <a href="#booking" class="bg-emerald-500 hover:bg-emerald-600 text-white block w-full text-center px-4 py-2 mt-2 rounded-lg text-base font-medium shadow-sm hover:shadow-md transition-all">Reserver Maintenant</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-bg w-full h-[calc(100vh-80px)] flex items-center justify-center text-white relative">
+            <div class="text-center px-4">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight animate-fade-in-down">
+                    Retrouver la chambre parfaite pour votre sejour 
+                </h1>
+                <p class="text-lg sm:text-xl md:text-2xl mb-8 max-w-2xl mx-auto animate-fade-in-up animation-delay-300">
+                Des chambres Comfortable, flexible, et parfaite pour voutre sejour. 
+                </p>
+                <a href="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/Rent%20Apartment%20Booking%20Template/2.jpeg" class="bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-3 px-8 rounded-lg text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 animate-fade-in-up animation-delay-600">
+                    Explorer nos chambres
+                </a>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 md:p-8 bg-white/90 backdrop-blur-sm shadow-lg rounded-t-xl md:mx-auto md:max-w-4xl md:mb-[-40px] transform md:translate-y-1/2">
+                <form class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
+                    <div>
+                        <label for="location-search" class="block text-sm font-medium text-slate-700 mb-1">Emplacement</label>
+                        <input type="text" id="location-search" placeholder="Ex.,balcon,Vue sur la mer... " class="w-full p-3 text-slate-700 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label for="price-range" class="block text-sm font-medium text-slate-700 mb-1">Prix</label>
+                        <select id="price-range" class="w-full p-3 border border-slate-300 rounded-lg shadow-sm text-slate-700 focus:ring-emerald-500 focus:border-emerald-500">
+                            <option>N'importe</option>
+                            <option>10,000frs - 20,000frs</option>
+                            <option>20,000frs - 30,000</option>
+                            <option>30,000frs+</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="bedrooms-filter" class="block text-sm font-medium text-slate-700 mb-1">Nombres de Lits</label>
+                        <select id="bedrooms-filter" class="w-full p-3 border border-slate-300 rounded-lg shadow-sm text-slate-700 focus:ring-emerald-500 focus:border-emerald-500">
+                            <option>N'importe</option>
+                            <option>1 Lit</option>
+                            <option>2 Lits</option>
+                            <option>3+ Lits</option>
+                        </select>
+                    </div>
+                    <button type="button" class="bg-sky-500 hover:bg-sky-600 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:shadow-lg transition-all w-full sm:col-span-2 lg:col-span-1">
+                     Rechercher
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <div class="pt-24 md:pt-32"></div>
+
+        <section id="apartments" class="py-8 sm:py-16 bg-slate-100">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">Nos chambres premium</h2>
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto">Decouvrez une varieter de chambres mis a votere diposition.Des chambres simple a des Chambres pour familes.</p>
+                </div>
+
+                <div class="mb-10 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <div class="flex flex-wrap gap-2">
+                        <select id="filter-location" class="p-2 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 bg-white">
+                            <option value="">Toutes Emplacements</option>
+                            <option value="Downtown Core">Balcon</option>
+                            <option value="Riverside District">Vue sur la plage</option>
+                            <option value="Parkside Suburb">Chambres simple</option>
+                            <option value="Uptown Views">Vue sur la ville</option>
+                        </select>
+                        <select id="filter-price" class="p-2 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 bg-white">
+                            <option value="">Tous prix</option>
+                            <option value="0-1500">Moins de 15,000frs</option>
+                            <option value="1500-2500">15,000frs - 25,000frs</option>
+                            <option value="2500-100000"> plus de 25,000frs</option>
+                        </select>
+                        <select id="filter-amenities" class="p-2 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 bg-white">
+                            <option value="">Toutes les commodites</option>
+                            <option value="gym">Salle de sport</option>
+                            <option value="pool">Piscine</option>-
+                            <option value="pet friendly">Pet Friendly</option>
+                            <option value="balcony">Balcon</option>
+                        </select>
+                    </div>
+                    <div>
+                        <select id="sort-apartments" class="p-2 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 bg-white">
+                            <option value="featured">Trier par: Recomandations</option>
+                            <option value="price-asc">Prix: Du plus bas au plus eleve</option>
+                            <option value="price-desc">Prix:Du plus eleve au plus bas<option>
+                            <option value="rating-desc">les mieux notes</option>
+                        </select>
+                    </div>
+                </div>
+
+                
+                    <div id="apartment-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group">
+                        <img src="images\img (1).jpg" alt="Chic Downtown Loft" class="w-full object-cover group-hover:opacity-90 transition-opacity">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-slate-800 mb-2">Chic Downtown Loft</h3>
+                            <p class="text-sm text-slate-500 mb-1 flex items-center">
+                                <i class="fas fa-map-marker-alt mr-2 text-emerald-500"></i>
+                                Downtown Core
+                            </p>
+                            <div class="flex flex-wrap justify-start items-center text-xs text-slate-600 mt-2 mb-3 space-x-3">
+                                <span><i class="fas fa-bed mr-1 text-emerald-500"></i> 1 Bed</span>
+                                <span><i class="fas fa-bath mr-1 text-emerald-500"></i> 1 Bath</span>
+                                <span><i class="fas fa-ruler-combined mr-1 text-emerald-500"></i> 850 sqft</span>
+                            </div>
+                            <p class="text-lg font-bold text-emerald-600 mb-3">$2,200 <span class="text-sm font-normal text-slate-500">/month</span></p>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed apartment-card-description">A stylish loft with modern amenities, perfect for professionals seeking city life and vibrant surroundings.</p>
+                            <button onclick="scrollToBooking('Chic Downtown Loft')" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-medium py-2.5 px-4 rounded-lg shadow-sm hover:shadow-md transition-all">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group">
+                        <img src="images\img (2).jpg" alt="Riverside Serenity Suite" class="w-full object-cover group-hover:opacity-90 transition-opacity">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-slate-800 mb-2">Riverside Serenity Suite</h3>
+                            <p class="text-sm text-slate-500 mb-1 flex items-center">
+                                <i class="fas fa-map-marker-alt mr-2 text-emerald-500"></i>
+                                Riverside District
+                            </p>
+                            <div class="flex flex-wrap justify-start items-center text-xs text-slate-600 mt-2 mb-3 space-x-3">
+                                <span><i class="fas fa-bed mr-1 text-emerald-500"></i> 2 Bed</span>
+                                <span><i class="fas fa-bath mr-1 text-emerald-500"></i> 2 Bath</span>
+                                <span><i class="fas fa-ruler-combined mr-1 text-emerald-500"></i> 1100 sqft</span>
+                            </div>
+                            <p class="text-lg font-bold text-emerald-600 mb-3">$1,850 <span class="text-sm font-normal text-slate-500">/month</span></p>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed apartment-card-description">Enjoy peaceful river views from this beautifully appointed 2-bedroom suite. Ideal for relaxation.</p>
+                            <button onclick="scrollToBooking('Riverside Serenity Suite')" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-medium py-2.5 px-4 rounded-lg shadow-sm hover:shadow-md transition-all">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group">
+                        <img src="images\img (3).jpg" alt="Parkview Family Home" class="w-full object-cover group-hover:opacity-90 transition-opacity">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-slate-800 mb-2">Parkview Family Home</h3>
+                            <p class="text-sm text-slate-500 mb-1 flex items-center">
+                                <i class="fas fa-map-marker-alt mr-2 text-emerald-500"></i>
+                                Parkside Suburb
+                            </p>
+                            <div class="flex flex-wrap justify-start items-center text-xs text-slate-600 mt-2 mb-3 space-x-3">
+                                <span><i class="fas fa-bed mr-1 text-emerald-500"></i> 3 Bed</span>
+                                <span><i class="fas fa-bath mr-1 text-emerald-500"></i> 2 Bath</span>
+                                <span><i class="fas fa-ruler-combined mr-1 text-emerald-500"></i> 1500 sqft</span>
+                            </div>
+                            <p class="text-lg font-bold text-emerald-600 mb-3">$2,900 <span class="text-sm font-normal text-slate-500">/month</span></p>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed apartment-card-description">Spacious 3-bedroom home with a garden, ideal for families. Close to parks and schools.</p>
+                            <button onclick="scrollToBooking('Parkview Family Home')" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-medium py-2.5 px-4 rounded-lg shadow-sm hover:shadow-md transition-all">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group">
+                        <img src="images\img (5).jpg" alt="Studio Sparkle" class="w-full object-cover group-hover:opacity-90 transition-opacity">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-slate-800 mb-2">Studio Sparkle</h3>
+                            <p class="text-sm text-slate-500 mb-1 flex items-center">
+                                <i class="fas fa-map-marker-alt mr-2 text-emerald-500"></i>
+                                Downtown Core
+                            </p>
+                            <div class="flex flex-wrap justify-start items-center text-xs text-slate-600 mt-2 mb-3 space-x-3">
+                                <span><i class="fas fa-bed mr-1 text-emerald-500"></i> Studio</span>
+                                <span><i class="fas fa-bath mr-1 text-emerald-500"></i> 1 Bath</span>
+                                <span><i class="fas fa-ruler-combined mr-1 text-emerald-500"></i> 550 sqft</span>
+                            </div>
+                            <p class="text-lg font-bold text-emerald-600 mb-3">$1,450 <span class="text-sm font-normal text-slate-500">/month</span></p>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed apartment-card-description">A bright and modern studio apartment, perfect for solo travelers or couples. Compact and chic.</p>
+                            <button onclick="scrollToBooking('Studio Sparkle')" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-medium py-2.5 px-4 rounded-lg shadow-sm hover:shadow-md transition-all">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group">
+                        <img src="images\img (7).jpg" alt="Uptown Modern Flat" class="w-full object-cover group-hover:opacity-90 transition-opacity">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-slate-800 mb-2">Uptown Modern Flat</h3>
+                            <p class="text-sm text-slate-500 mb-1 flex items-center">
+                                <i class="fas fa-map-marker-alt mr-2 text-emerald-500"></i>
+                                Uptown Views
+                            </p>
+                            <div class="flex flex-wrap justify-start items-center text-xs text-slate-600 mt-2 mb-3 space-x-3">
+                                <span><i class="fas fa-bed mr-1 text-emerald-500"></i> 2 Bed</span>
+                                <span><i class="fas fa-bath mr-1 text-emerald-500"></i> 2 Bath</span>
+                                <span><i class="fas fa-ruler-combined mr-1 text-emerald-500"></i> 1250 sqft</span>
+                            </div>
+                            <p class="text-lg font-bold text-emerald-600 mb-3">$2,600 <span class="text-sm font-normal text-slate-500">/month</span></p>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed apartment-card-description">Sleek and contemporary 2-bedroom flat in the bustling uptown area with great city views.</p>
+                            <button onclick="scrollToBooking('Uptown Modern Flat')" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-medium py-2.5 px-4 rounded-lg shadow-sm hover:shadow-md transition-all">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group">
+                        <img src="images\img (14).jpg" alt="Cozy Garden Studio" class="w-full object-cover group-hover:opacity-90 transition-opacity">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-slate-800 mb-2">Cozy Garden Studio</h3>
+                            <p class="text-sm text-slate-500 mb-1 flex items-center">
+                                <i class="fas fa-map-marker-alt mr-2 text-emerald-500"></i>
+                                Parkside Suburb
+                            </p>
+                            <div class="flex flex-wrap justify-start items-center text-xs text-slate-600 mt-2 mb-3 space-x-3">
+                                <span><i class="fas fa-bed mr-1 text-emerald-500"></i> 1 Bed</span>
+                                <span><i class="fas fa-bath mr-1 text-emerald-500"></i> 1 Bath</span>
+                                <span><i class="fas fa-ruler-combined mr-1 text-emerald-500"></i> 600 sqft</span>
+                            </div>
+                            <p class="text-lg font-bold text-emerald-600 mb-3">$1,350 <span class="text-sm font-normal text-slate-500">/month</span></p>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed apartment-card-description">Charming studio with a private garden entrance. Offers a quiet retreat from city noise.</p>
+                            <button onclick="scrollToBooking('Cozy Garden Studio')" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-medium py-2.5 px-4 rounded-lg shadow-sm hover:shadow-md transition-all">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="py-8 sm:py-16 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mx-auto">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">Reserver votre sejour</h2>
+                        <p class="text-lg text-slate-600">Rempliser ce formulaire pour reserver une chambre</p>
+                    </div>
+                    <form id="bookingForm" class="space-y-6 bg-slate-50 p-8 sm:p-10 rounded-xl shadow-xl">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-slate-700 mb-1">Nom et Prenom</label>
+                            <input type="text" name="name" id="name" required class="w-full p-3 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500" placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-slate-700 mb-1">Address Email</label>
+                            <input type="email" name="email" id="email" required class="w-full p-3 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500" placeholder="exemple@exemple.com">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-slate-700 mb-1">📞Telephone</label>
+                            <input type="tel" name="phone" id="phone" required class="w-full p-3 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500" placeholder="+237 675-423-456">
+                        </div>
+                        <div>
+                            <label for="apartment-select" class="block text-sm font-medium text-slate-700 mb-1">Selectioner votre Chambre</label>
+                            <select name="apartment" id="apartment-select" required class="w-full p-3 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500 bg-white">
+                                <option value="" disabled selected>Choisisez une chambres</option>
+                                <option value="Chic Downtown Loft" data-price="20000">Balcon - 20,000frs/nuit</option>
+                                <option value="Riverside Serenity Suite" data-price="30000">vue sur la plage - 30000frs/nuit</option>
+                                <option value="Parkview Family Home" data-price="50000">chambres familial - 50000frs/nuit</option>
+                                <option value="Studio Sparkle" data-price="35000">Chambres pour couple - 25,000/nuit</option>
+                                <option value="Uptown Modern Flat" data-price="26000">vue sur la ville - 26,000frs/nuit</option>
+                                <option value="Cozy Garden Studio" data-price="13500">chambre simple - 13500frs/nuit</option>
+                            </select>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="start-date" class="block text-sm font-medium text-slate-700 mb-1">Date de debut du sejour</label>
+                                <input type="date" name="start-date" id="start-date" required class="w-full p-3 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500" min="">
+                            </div>
+                            <div>
+                                <label for="duration" class="block text-sm font-medium text-slate-700 mb-1">durree (nuits)</label>
+                                <input type="number" name="duration" id="duration" min="1" max="12" required class="w-full p-3 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500" placeholder="e.g., 3">
+                            </div>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:shadow-lg transition-all text-lg">
+                                Envoyer 
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="py-8 sm:py-16 bg-slate-100">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">Ce que nos Client disent</h2>
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto">Ecouter de nos client.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <div class="flex items-center mb-4">
+                            <img src="testimonial-2.jpg" alt="Avatar kamdem david" class="w-16 h-16 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="font-semibold text-slate-800 text-lg">kamdem david</h4>
+                                <div class="flex text-yellow-400">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">"The room was fantastic, clean, and in a great location. The booking process was smooth and the team was very helpful. Highly recommend!"</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <div class="flex items-center mb-4">
+                            <img src="testimonial-3.jpg" alt="Avatar kamdem david" class="w-16 h-16 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="font-semibold text-slate-800 text-lg">kamdem david</h4>
+                                <div class="flex text-yellow-400">
+                                   <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">"A perfect solution for my month-long business trip. The amenities were top-notch and the apartment felt like a true home. Will definitely use again."</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg md:col-span-2 lg:col-span-1">
+                         <div class="flex items-center mb-4">
+                            <img src="testimonial-1.jpg" alt="Avatar Lisa Chen" class="w-16 h-16 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="font-semibold text-slate-800 text-lg">maman laucadine </h4>
+                                <div class="flex text-yellow-400">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">"My family and I stayed for two months and it was exceptional. The apartment was spacious, well-equipped, and the customer service was always responsive."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-8 sm:py-16 bg-emerald-600 text-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-6">Pret a trouver la chambre de vos reves ?</h2>
+                <p class="text-lg sm:text-xl mb-8 max-w-2xl mx-auto">
+                    Qu'attendez vous pour reserver votre chambres parfaite. Explorer nos list ou contcter nous pour des toouches personaliser pour une chambre plus parfaite.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="#apartments" class="bg-white hover:bg-slate-100 text-emerald-600 font-semibold py-3 px-8 rounded-lg text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
+                        Regarder nos chambres
+                    </a>
+                    <a href="https://wa.me/+237656259556?text=Hi%2C%20I'm%20interested%20in%20your%20apartments." target="_blank" class="bg-sky-500 hover:bg-sky-600 text-white font-semibold py-3 px-8 rounded-lg text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 flex items-center">
+                        <i class="fab fa-whatsapp h-5 w-5 mr-2"></i> Chatter sur WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-8 sm:py-16 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">Contactez-nous</h2>
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto">Vous avez une question ou avez besoin d'asistance? Nous sommes la pour vous aider.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+                    <form id="contactForm" class="space-y-6 bg-slate-50 p-8 sm:p-10 rounded-xl shadow-xl">
+                        <div>
+                            <label for="contact-name" class="block text-sm font-medium text-slate-700 mb-1">Nom et Prenom</label>
+                            <input type="text" name="contact-name" id="contact-name" required class="w-full p-3 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500" placeholder="mael lavoisier">
+                        </div>
+                        <div>
+                            <label for="contact-email" class="block text-sm font-medium text-slate-700 mb-1">Address Email </label>
+                            <input type="email" name="contact-email" id="contact-email" required class="w-full p-3 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500" placeholder="votre.email@exemple.com">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-slate-700 mb-1">Message</label>
+                            <textarea name="message" id="message" rows="4" required class="w-full p-3 border border-slate-300 rounded-lg shadow-sm focus:ring-emerald-500 focus:border-emerald-500" placeholder="Comment pouvons nous vous aider?"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full bg-sky-500 hover:bg-sky-600 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:shadow-lg transition-all text-lg">
+                                Envoyer 
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="space-y-8">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-slate-800 mb-4">Information De Contact</h3>
+                            <ul class="space-y-3 text-slate-600">
+                                <li class="flex items-center">
+                                    <i class="fas fa-envelope h-6 w-6 mr-3 text-emerald-500"></i>
+                                    <span>Email: <a href="mailto:info@apexliving.com" class="hover:text-emerald-600">info@hotelKSD.com</a></span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-phone-alt h-6 w-6 mr-3 text-emerald-500"></i>
+                                    <span>Phone: <a href="tel:+1234567890" class="hover:text-emerald-600">+237656259556</a></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-map-marker-alt h-6 w-6 mr-3 text-emerald-500 flex-shrink-0 mt-1"></i>
+                                    <span>Office: 123 hotel ksd, Douala, ST 12345</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-semibold text-slate-800 mb-4">Notre Emplacement</h3>
+                            <div class="map-placeholder w-full h-72">
+                                <img src="images/img (1)" alt="Emplacement">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-800 text-slate-300 py-12 sm:py-16">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-semibold text-white mb-4">HOTEL <span class="text-sky-400">KSD</span></h3>
+                    <p class="text-sm mb-4">Nous vous offront des chambres premium chic et elegant.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-facebook-f h-6 w-6"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-instagram h-6 w-6"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-twitter h-6 w-6"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-4">Liens rapid</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-sm text-slate-400 hover:text-white transition-colors">Accueil</a></li>
+                        <li><a href="#apartments" class="text-sm text-slate-400 hover:text-white transition-colors">Chambres</a></li>
+                        <li><a href="#booking" class="text-sm text-slate-400 hover:text-white transition-colors">Reservation</a></li>
+                        <li><a href="#reviews" class="text-sm text-slate-400 hover:text-white transition-colors">Avis et notes</a></li>
+                        <li><a href="#contact" class="text-sm text-slate-400 hover:text-white transition-colors">A Propos!</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-white transition-colors">FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-white transition-colors">Term & confidentialiter</a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-white transition-colors">Term de service </a></li>
+                        <li><a href="#" class="text-sm text-slate-400 hover:text-white transition-colors">Cookies</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-4">Rester informer</h3>
+                    <p class="text-sm text-slate-400 mb-3">Abonner vous sur notre page pour avoir nos mise a jour et promotion</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Entrer votre email" class="w-full p-2.5 rounded-l-lg border-0 focus:ring-2 focus:ring-emerald-500 text-slate-800 text-sm">
+                        <button type="submit" class="bg-emerald-500 hover:bg-emerald-600 text-white p-2.5 rounded-r-lg text-sm font-medium transition-colors">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-slate-700 pt-8 text-center">
+                <p class="text-sm text-slate-400">© <span id="currentYear"></span>HOTEL KSD. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="bookingModal" class="fixed inset-0 z-[60] modal-backdrop items-center justify-center p-4 hidden transition-opacity duration-300 ease-in-out opacity-0">
+        <div class="bg-white rounded-xl shadow-2xl max-w-lg w-full mx-auto p-6 sm:p-8 transform transition-all duration-300 ease-in-out scale-95 opacity-0" id="modalContent">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-semibold text-slate-800">Resumer de Reservation</h3>
+                <button id="closeModalButton" class="text-slate-400 hover:text-slate-600 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <div class="space-y-4 text-slate-600">
+                <p><strong>Nom:</strong> <span id="summaryName"></span></p>
+                <p><strong>Email:</strong> <span id="summaryEmail"></span></p>
+                <p><strong>TelePhone:</strong> <span id="summaryPhone"></span></p>
+                <hr class="my-3 border-slate-200">
+                <p><strong>Chambres:</strong> <span id="summaryApartmentName"></span></p>
+                <p><strong> prix pour nuit:</strong><span id="summaryMonthlyCost"> </span>frs</p>
+                <p><strong>Temps:</strong> <span id="summaryDuration"></span> nuit</p>
+                <p><strong>Debut du sejour:</strong> <span id="summaryStartDate"></span></p>
+                <hr class="my-3 border-slate-200">
+                <p class="text-lg font-semibold text-slate-800"><strong>Total de prix estimer:</strong> <span id="summaryTotalCost" class="text-emerald-600"></span>frs</p>
+            </div>
+            <div class="mt-8 text-center">
+                <p class="text-sm text-slate-500 mb-3">Merci pour votre requete de reservation! Nous allons vous contacter sous peut pour confirmer votre requete.</p>
+                <button id="modalConfirmButton" class="bg-emerald-500 hover:bg-emerald-600 text-white font-medium py-2.5 px-6 rounded-lg shadow-sm hover:shadow-md transition-all">
+                    Okay! c'est compris
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="js\script.js"></script>
+
+</body>
+</html>
